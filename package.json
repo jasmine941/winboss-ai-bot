@@ -1,0 +1,19 @@
+{
+  "name": "winboss-ai-bot",
+  "version": "1.0.0",
+  "description": "Telegram AI bot for team updates, campaign memory, and image analysis",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "openai": "^4.104.0"
+  }
+}
